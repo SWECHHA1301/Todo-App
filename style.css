@@ -1,0 +1,111 @@
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+    background-color: #0F172A;
+    color: #F8FAFC;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#cont {
+    width: 50%;
+    height: 60%;
+    background-color: #1E293B;
+    padding: 21px;
+    border: 1px solid #334155;
+    border-radius: 21px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 21px;
+    overflow: hidden;
+}
+
+#input-btn {
+    display: flex;
+    gap: 21px;
+    flex-shrink: 0;
+}
+
+input {
+    padding: 11px 21px;
+    border-radius: 21px;
+    border: 1px solid #334155;
+    outline: none;
+    background-color: #F1F5F9;
+    color: #0F172A;
+}
+
+
+button {
+    background-color: #38BDF8;
+    color: #0F172A;
+    padding: 11px 21px;
+    border-radius: 21px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: #0EA5E9;
+}
+
+#ol-list {
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 0 30px;
+    scrollbar-width: none;
+}
+
+#ol-list::-webkit-scrollbar {
+    display: none;
+}
+
+#ol-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 21px;
+    color: #F8FAFC;
+}
+
+.btn-container {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-shrink: 0;
+}
+
+.btn-container button {
+    background-color: #334155;
+    color: #38BDF8;
+    padding: 11px 15px;
+    border: 1px solid #475569;
+    border-radius: 12px;
+}
+
+.btn-container button:hover {
+    background-color: #475569;
+}
+
+.btn-container button:last-child {
+    color: #FB7185;
+}
+
+.btn-container button:last-child:hover {
+    background-color: #881337;
+}
